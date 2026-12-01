@@ -1,0 +1,2 @@
+# iPhone-only rules, matched before shared routing rules.
+IP-CIDR,192.168.8.230/32,TAILSCALE,no-resolve

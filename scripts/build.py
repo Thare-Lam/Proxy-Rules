@@ -138,7 +138,9 @@ def build(repository, output):
     with concurrent.futures.ThreadPoolExecutor(max_workers=5) as pool:
         snapshots = dict(zip(urls, pool.map(load_set, urls)))
     base = f'https://raw.githubusercontent.com/{repository}/release/'
-    sr_rules, clash_rules, providers, files = [], [], {}, {}
+    mobile_lines = (ROOT / 'source/shadowrocket-rules.list').read_text().splitlines()
+    sr_rules = [line.strip() for line in mobile_lines if line.strip() and not line.lstrip().startswith('#')]
+    clash_rules, providers, files = [], {}, {}
     adaptations = []
     for rule in rules:
         policy_index = 1 if rule[0] == 'FINAL' else 2

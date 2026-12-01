@@ -2,6 +2,8 @@
 
 统一来源为 `source/routing.json` 中的策略组、分流顺序，以及根目录的各个 `.list` 文件。`source/shadowrocket.conf` 保存 iOS 专用 DNS、Host 和 URL Rewrite 等设置。上游许可证及原文件保留。
 
+iPhone 专用分流写入 `source/shadowrocket-rules.list`，优先于共享规则，仅进入 Shadowrocket 产物。Jarvis 的主机地址由手机模板单独纳入 TUN；其他局域网地址继续沿用原旁路策略。
+
 修改后 GitHub Actions 同时生成 Shadowrocket.conf 和 OpenClash.yaml，提交到 `release` 分支。工作流也在每天北京时间 03:23 抓取外部规则集。生成器失败时任务报错，发布分支保留上一个版本。首次 fork 后需要在 Actions 页面启用工作流并运行一次。
 
 ## 输出与一致性
