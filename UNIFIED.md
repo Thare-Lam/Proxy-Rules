@@ -14,7 +14,7 @@ iPhone 专用分流写入 `source/shadowrocket-rules.list`，优先于共享规�
 - `conversion-report.json` 列出两端差异。Mihomo 无对应语义的 USER-AGENT、URL-REGEX 项在小火箭保留，并记入报告。新的未知规则类型使构建失败，等待显式适配。
 - `PROTOCOL` 转换为 Mihomo `NETWORK`，`FINAL` 转为 `MATCH`。小火箭组的秒级 timeout 转为毫秒。地区“其他节点”的负向前瞻转换为 Mihomo 的 exclude-filter。
 
-本次以作者默认策略为基础。AI 默认美国组，Google 默认日本组，地区组沿用作者的自动测速类型。手机和路由器的节点选项取决于各自订阅。
+两端共用服务分组默认值。AI、油管、谷歌、微软、邮件、电报、代码托管和非中国走 PROXY。苹果服务、苹果推送、香港银行、私有网络、国内服务和漏网之鱼走 DIRECT。汇丰香港和券商服务走香港节点组。DNS 与 WebRTC 防泄露使用 REJECT。地区组自动测速，具体节点由各端订阅提供。
 
 ## 本地生成
 
