@@ -1190,7 +1190,7 @@
         "IP-CIDR,74.125.0.0/16,no-resolve"
       ]
     },
-    "set-5fe3ca41ae8c70bc96cf": {
+    "set-5e1ea279474297f7ce57": {
       "type": "inline",
       "behavior": "classical",
       "payload": [
@@ -1210,6 +1210,7 @@
         "DOMAIN-SUFFIX,chatgpt.com",
         "DOMAIN-SUFFIX,livekit.cloud",
         "DOMAIN-SUFFIX,oaistatic.com",
+        "DOMAIN-SUFFIX,oaistatsig.com",
         "DOMAIN-SUFFIX,oaiusercontent.com",
         "DOMAIN-SUFFIX,openai.com",
         "DOMAIN-SUFFIX,sora.com",
@@ -43382,7 +43383,7 @@
     "DOMAIN,translate.googleapis.com,📹 油管视频",
     "DOMAIN,translate-pa.googleapis.com,📹 油管视频",
     "RULE-SET,set-7f12888c301c5a6df33b,🔍 谷歌服务",
-    "RULE-SET,set-5fe3ca41ae8c70bc96cf,🤖 AI 服务",
+    "RULE-SET,set-5e1ea279474297f7ce57,🤖 AI 服务",
     "RULE-SET,set-121e30910b3aa5450d12,📹 油管视频",
     "RULE-SET,set-e66ee10cbe7155e36ff2,🔒 国内服务",
     "RULE-SET,set-f8447af8ff4779fdfa77,🏠 私有网络",

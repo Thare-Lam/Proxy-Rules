@@ -1,8 +1,8 @@
 {
   "repository": "Thare-Lam/Proxy-Rules",
   "files": {
-    "Shadowrocket.conf": "b7839188b3dec4ec6c5f326296a5527c87e9c88e7dc0fa3bf5df999a9a052051",
-    "OpenClash.yaml": "2d923023f4727311af35558ab847fbc0a478ab25ed1ed77cdb7e63fa66ba02a3"
+    "Shadowrocket.conf": "a8010cb298ce396418b5d9d37d3aabba1f62b0075fc18ea22d3af77566ea5426",
+    "OpenClash.yaml": "a068208562c279ef058a41d9f08826ed90604ab9ac6e44508bede9cd9e99f2d5"
   },
   "rulesets": 22
 }
